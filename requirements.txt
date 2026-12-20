@@ -1,0 +1,6 @@
+ultralytics==8.4.250
+opencv-python
+numpy
+pandas
+matplotlib
+pillow
